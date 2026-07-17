@@ -1,0 +1,16 @@
+{
+  "name": "destructive-guard",
+  "owner": {
+    "name": "Valera Kovalskii"
+  },
+  "metadata": {
+    "description": "destructive-guard — a Claude Code PreToolUse hook that intercepts destructive shell commands (rm -rf, git reset --hard, docker prune, kubectl delete, terraform destroy, DROP TABLE…) and turns them into a y/N confirmation. Works even in bypassPermissions."
+  },
+  "plugins": [
+    {
+      "name": "destructive-guard",
+      "source": ".",
+      "description": "Детект команд на удаление (rm/shred/dd/mkfs, git reset --hard/push --force/filter-branch, docker prune/compose down -v, kubectl delete, terraform/pulumi destroy, aws/gcloud/az delete, redis FLUSHALL, SQL DROP/TRUNCATE + mongo dropDatabase) → запрос подтверждения y/n. Работает даже в bypassPermissions. Звук + macOS-баннер."
+    }
+  ]
+}

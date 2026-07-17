@@ -7,7 +7,7 @@
 Разбор по токенам (первый токен каждой простой команды после split по `; && || | & ( ) \``),
 поэтому `perform`/`transform`/`terraform` **не** ловятся.
 
-📖 **Интерактивный справочник всех правил:** https://vakovalskii.github.io/ontoship/
+📖 **Лендинг + интерактивный справочник всех правил:** https://vakovalskii.github.io/destructive-guard/
 
 ## Что ловит
 

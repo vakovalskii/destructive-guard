@@ -12,8 +12,8 @@ import sys
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.join(HERE, "..", "..")
-HOOK = os.path.join(ROOT, "destructive-guard", "hooks", "confirm-destructive.py")
+ROOT = os.path.join(HERE, "..")
+HOOK = os.path.join(ROOT, "hooks", "confirm-destructive.py")
 
 # (описание, команда, ждём_ask)
 ASK_CASES = [
@@ -259,8 +259,8 @@ class TestConfirmDestructive(unittest.TestCase):
 
     def test_manifests_valid_json(self):
         for rel in (".claude-plugin/marketplace.json",
-                    "destructive-guard/.claude-plugin/plugin.json",
-                    "destructive-guard/hooks/hooks.json"):
+                    ".claude-plugin/plugin.json",
+                    "hooks/hooks.json"):
             with self.subTest(file=rel):
                 with open(os.path.join(ROOT, rel)) as f:
                     json.load(f)
